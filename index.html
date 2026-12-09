@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>和一｜底部连续材质评审</title>
+  <meta name="description" content="和一盲人推拿 V3.5 底部纸带材质评审看板：七套方案的四卡连续性、单卡落位与底部局部对比。">
+  <meta name="theme-color" content="#533E2E">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/material-review.css">
+</head>
+<body>
+  <header class="review-header">
+    <div>
+      <span class="eyebrow">MATERIAL REVIEW / V3.5 EXPLORATION</span>
+      <h1>底部连续景观评审</h1>
+      <p>只比较底部纸雕、光带与阴影的关系，上部四卡品牌母版保持不变。</p>
+    </div>
+    <span class="back-link" aria-hidden="true">V3.5 · 2026-12-09</span>
+  </header>
+
+  <main>
+    <section class="review-toolbar" aria-label="评审控制">
+      <div>
+        <strong>先看整体，再看局部</strong>
+        <span>整卷检查连续性，单卡检查落位，底部局部检查材质。</span>
+      </div>
+      <div class="toolbar-actions">
+        <div class="view-switch" role="group" aria-label="全部方案视图">
+          <button class="view-button is-active" data-global-view="series" type="button">四卡连续</button>
+          <button class="view-button" data-global-view="card" type="button">单卡对比</button>
+          <button class="view-button" data-global-view="bottom" type="button">底部局部</button>
+        </div>
+        <div class="card-switch is-hidden" role="group" aria-label="单卡选择">
+          <button class="card-button is-active" data-card-index="0" type="button">图一</button>
+          <button class="card-button" data-card-index="1" type="button">图二</button>
+          <button class="card-button" data-card-index="2" type="button">图三</button>
+          <button class="card-button" data-card-index="3" type="button">图四</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="schemeGrid" class="scheme-grid" aria-label="底部材质方案"></section>
+    <p id="choiceStatus" class="choice-status" aria-live="polite">尚未选择倾向方案。</p>
+  </main>
+
+  <template id="schemeTemplate">
+    <article class="scheme-card">
+      <header class="scheme-heading">
+        <div>
+          <span class="scheme-kind"></span>
+          <h2 class="scheme-title"></h2>
+        </div>
+        <button class="vote-button" type="button">我倾向这个方案</button>
+      </header>
+      <p class="scheme-description"></p>
+      <div class="material-stage" aria-label="材质视觉预览">
+        <div class="stage-canvas"></div>
+      </div>
+      <div class="stage-caption">同一张 7680×1080 全景母版 · 图卡边界仅作参考</div>
+    </article>
+  </template>
+  <script type="module" src="./src/material-review.js"></script>
+</body>
+</html>
