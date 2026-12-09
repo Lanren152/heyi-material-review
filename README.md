@@ -13,3 +13,7 @@ V3.5 四卡全景母版底部纸带的方案评审页。三种视图：四卡连
 - 正式候选 C 纸雕与柔光混合
 
 资源已转 WebP，全景层 7680×1080 保持原生尺寸。
+
+## 部署
+
+本目录是 GitHub Pages 发布源，仓库 `Lanren152/heyi-material-review`，分支 `main`，根目录发布。改完直接在本目录 `git add/commit/push`，Pages 自动重建；不要改 GitHub 网页端以外的构建配置。
